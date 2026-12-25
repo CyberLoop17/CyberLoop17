@@ -1,16 +1,25 @@
-## Hi there 👋
+# Howdy, I'm CyberLoop17 ✌️
 
-<!--
-**CyberLoop17/CyberLoop17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Code and coffee. Frontend engineer.
 
-Here are some ideas to get you started:
+> Hello there, I'm a DevOps engineer. Learning Hungarian & Latvian. Mostly C++ & Python. 🎧 🎯
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly clean code and Linux.
+
+**Any fun fact?**
+I have a folder called misc that I never open.
+
+**What do you do outside of code?**
+Into piano and plants. Collecting hobbies faster than time.
+
+**What do you work with?**
+`Rust` · `OCaml` · `TypeScript & Node.js` · `Go & Docker` · `PHP`.
+
+**What are you working on right now?**
+Building a side project that keeps growing; Exploring debugging.
+
+**Which languages do you speak?**
+Speaks German & Slovak.
+
+_Have a good one!_
